@@ -1,5 +1,9 @@
 # Snake Game
 
+![banner](banner.svg)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 The classic Snake game in Python, using the built-in `turtle` module.
 
 ## Run it
