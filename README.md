@@ -6,6 +6,8 @@
 
 The classic Snake game in Python, using the built-in `turtle` module.
 
+![Preview of the game code](https://sloth-zip.github.io/previews/snake-game.jpg)
+
 ## Run it
 You need Python 3 with Tkinter (included in the usual Windows and macOS installers).
 ```
